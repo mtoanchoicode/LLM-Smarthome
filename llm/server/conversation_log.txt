@@ -1,0 +1,36 @@
+ID: 3
+User Prompt: Yes sure I just wake up now and feel tired
+Assistant Response: 1. Good morning! How about we start by checking your phone for any important messages or updates?
+2. Let's then move on to brushing your teeth to freshen up and start the day feeling refreshed.
+3. After brushing your teeth, it's a great idea to wash your face to awaken your senses and feel more alert.
+4. Lastly, would you like me to suggest some light stretching or breathing exercises to help boost your energy levels?
+--------------------------------------------------
+ID: 3
+User Prompt: Yes sure I just wake up now in the weekend
+Assistant Response: 1. Good morning! Let's start the day with some gentle stretching exercises to wake up your muscles and improve flexibility.
+2. After stretching, it's important to stay hydrated. Let me remind you to drink a glass of water to kickstart your metabolism and keep you feeling refreshed.
+3. How about making yourself a cozy cup of tea to enjoy as you ease into your morning routine? I can help you start the kettle and prepare your favorite tea blend.
+4. Once you've had your tea, how about planning a relaxing activity for the rest of the morning? Let me know if you need any suggestions or assistance with anything else.
+--------------------------------------------------
+ID: 3
+User Prompt: Yes sure Weekend mornign routine please
+Assistant Response: 1. Brew coffee and pour it into a mug.
+2. Toast bread in the toaster until golden brown.
+3. While waiting for the toaster, gather the clothes you want to wear for the day.
+4. Once the toast is ready, enjoy your breakfast and then get dressed for the day.
+--------------------------------------------------
+ID: 3
+User Prompt: Yes sure Weekday morning routine please
+Assistant Response: 1. Brew Coffee: Start brewing a fresh pot of coffee to kickstart the morning routine.
+2. Toast Bread: Begin toasting some bread for a quick and easy breakfast option.
+3. Select Outfit: Assist in selecting and laying out the appropriate outfit for the day, making it easier for the user to get dressed.
+4. Set Alarm for Reminders: Set alarms or reminders for any important tasks or appointments throughout the day to help keep the user on schedule.
+--------------------------------------------------
+ID: 3
+User Prompt: Yes sure Weekday morning routine please
+Assistant Response: Sure! Here is a suggested list of tasks for the smart home robot to assist with your weekday morning routine:
+1. Brew a fresh pot of coffee to help you start your day off right.
+2. Toast bread for a quick and easy breakfast option.
+3. Lay out clothes or help pick out an outfit to streamline getting dressed in the morning. 
+4. Remind user about any appointments or tasks scheduled for the day.
+--------------------------------------------------
